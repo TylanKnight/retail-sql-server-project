@@ -2,7 +2,7 @@
 
 A CS660 coursework portfolio reconstruction by Tylan Knight, developed with AI assistance. Six related tables model customers, orders, order details, products, suppliers and categories.
 
-**Verified November 30, 2026:** six tables with 20 rows each, nine executed reports, and 22 passing rule/report assertions from user-run SSMS sessions. The corrected installer also passed a clean installation and an existing-database rejection check in a separate validation database. Ready for publication review; not yet published.
+**Verified November 30, 2026:** six tables with 20 rows each, nine executed reports, and 22 passing rule/report assertions from user-run SSMS sessions. The corrected installer also passed a clean installation and an existing-database rejection check in a separate validation database. Published portfolio reconstruction; see the verification record for scope and limitations.
 
 ## Run in SSMS
 
